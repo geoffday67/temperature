@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://www.netbeans.org/ns/project/1">
+    <type>com.microchip.mplab.nbide.embedded.makeproject</type>
+    <configuration>
+        <data xmlns="http://www.netbeans.org/ns/make-project/1">
+            <name>Temperature</name>
+            <creation-uuid>04c6b47d-3001-4fd4-b138-87bc6dd9bc0a</creation-uuid>
+            <make-project-type>0</make-project-type>
+            <sourceEncoding>ISO-8859-1</sourceEncoding>
+            <make-dep-projects/>
+            <sourceRootList>
+                <sourceRootElem>/Users/geoff/Documents/nRF bridge/nrf</sourceRootElem>
+                <sourceRootElem>/Users/geoff/Documents/RF bridge/PIC16F15225/cc1101</sourceRootElem>
+                <sourceRootElem>/Users/geoff/Documents/RF_bridge/PIC16F15225/cc1101</sourceRootElem>
+                <sourceRootElem>/Users/geoff/Documents/Bridge/PIC16F15225/cc1101</sourceRootElem>
+                <sourceRootElem>/Users/geoff/Documents/Temperature/Temperature.X</sourceRootElem>
+            </sourceRootList>
+            <confList>
+                <confElem>
+                    <name>default</name>
+                    <type>2</type>
+                </confElem>
+            </confList>
+            <formatting>
+                <project-formatting-style>false</project-formatting-style>
+            </formatting>
+        </data>
+    </configuration>
+</project>
